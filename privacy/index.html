@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garantelle — Politique de confidentialité / Privacy policy</title>
-<meta name="description" content="Politique de confidentialité de l’application Garantelle : tes données restent sur ton téléphone.">
+<meta name="description" content="Politique de confidentialité de l’application Garantelle : tes données restent sur ton téléphone, compte facultatif.">
 <meta name="robots" content="index, follow">
 <style>
   :root { --navy:#12244a; --navy-deep:#001141; --cream:#f6f0e4; --amber:#f5a623; --bg:#fbf9f5; --text:#1b1f2a; --muted:#5b6475; --card:#ffffff; --line:#e3dccd; }
@@ -19,6 +19,7 @@
   header p { margin:0; opacity:.85; }
   nav { margin-top:16px; display:flex; gap:10px; flex-wrap:wrap; }
   nav a { color:var(--navy-deep); background:var(--amber); padding:6px 14px; border-radius:999px; text-decoration:none; font-weight:600; }
+  nav a.alt { background:transparent; color:var(--cream); border:1px solid var(--cream); }
   main { max-width:820px; margin:0 auto; padding:8px 20px 56px; }
   section.lang { margin-top:32px; }
   h2 { margin:28px 0 8px; font-size:1.25rem; color:var(--navy); }
@@ -28,6 +29,7 @@
   th { background:rgba(245,166,35,.15); }
   tr:last-child td { border-bottom:0; }
   .note { background:var(--card); border-left:4px solid var(--amber); padding:12px 16px; border-radius:8px; margin:16px 0; }
+  .todo { background:#fff3cd; color:#5c4400; padding:1px 6px; border-radius:4px; font-weight:600; }
   .muted { color:var(--muted); font-size:.9rem; }
   footer { max-width:820px; margin:0 auto; padding:0 20px 40px; color:var(--muted); font-size:.85rem; }
   a { color:inherit; }
@@ -41,112 +43,161 @@
     <nav>
       <a href="#fr">Français</a>
       <a href="#en">English</a>
+      <a class="alt" href="../privacy/">Confidentialité</a>
+      <a class="alt" href="../cgu/">CGU</a>
+      <a class="alt" href="../cgv/">CGV</a>
     </nav>
   </div>
 </header>
 <main>
 
 <section id="fr" class="lang" lang="fr">
-  <p class="muted">Dernière mise à jour : 9 novembre 2026 · Application Android Garantelle</p>
+  <p class="muted">Dernière mise à jour : 15 novembre 2026 · Application Android Garantelle</p>
 
-  <div class="note"><strong>En bref :</strong> Garantelle fonctionne <strong>sans compte et sans serveur</strong>. Tes fiches, photos, tickets et factures restent <strong>sur ton téléphone</strong>. L’application ne contient <strong>ni publicité, ni outil de mesure d’audience, ni traceur</strong>.</div>
+  <div class="note"><strong>En bref :</strong> tes fiches, photos, tickets et factures restent <strong>sur ton téléphone</strong>. Un <strong>compte est facultatif</strong>. L’application ne contient <strong>ni publicité, ni outil de mesure d’audience, ni traceur</strong>. Si tu actives la sauvegarde dans ton compte, elle est <strong>chiffrée sur ton téléphone avec une clé que seul toi connais</strong>.</div>
 
   <h2>1. Qui est responsable ?</h2>
-  <p>Éditeur de l’application Garantelle.<br>Contact : <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a></p>
+  <p><strong>Éditeur :</strong> MKBIZZZ<br>
+Statut : entreprise individuelle en cours de création (le numéro SIREN et l’adresse seront indiqués ici dès l’immatriculation)<br>
+Contact : <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a></p>
 
-  <h2>2. Les données que tu saisis ou que l’application lit</h2>
+  <h2>2. Les données concernées</h2>
   <table>
     <tr><th>Donnée</th><th>Pourquoi</th><th>Où</th></tr>
-    <tr><td>Nom du produit, catégorie, magasin, date et prix d’achat, devise, pays, numéro de facture, notes</td><td>Calculer la garantie et te prévenir avant sa fin</td><td>Ton téléphone</td></tr>
-    <tr><td>Photos du produit, tickets et factures (photo, image, PDF)</td><td>Conserver ta preuve d’achat</td><td>Espace privé de l’application, sur ton téléphone</td></tr>
-    <tr><td>Réclamations (date d’envoi, défaut décrit)</td><td>Suivre le délai de réponse du vendeur</td><td>Ton téléphone</td></tr>
-    <tr><td>Ton nom, ton adresse, ta ville</td><td>Pré-remplir tes prochains courriers de réclamation</td><td>Ton téléphone</td></tr>
-    <tr><td>Réglages (langue, thème, rappels)</td><td>Faire fonctionner l’application</td><td>Ton téléphone</td></tr>
+    <tr><td>Nom du produit, catégorie, magasin, date et prix d’achat, devise, pays, numéro de facture, notes, entretiens, garanties en plus, lien de la notice</td><td>Calculer la garantie, te prévenir avant sa fin, suivre l’entretien</td><td>Ton téléphone</td></tr>
+    <tr><td>Photos du produit, tickets et factures (photo, image, PDF), texte lu sur ces images</td><td>Conserver ta preuve d’achat et retrouver une facture par un mot</td><td>Espace privé de l’application, sur ton téléphone</td></tr>
+    <tr><td>Empreinte (SHA-256) de chaque document et réponse d’horodatage</td><td>Prouver qu’un document existait à une date</td><td>Ton téléphone ; l’empreinte seule est envoyée à une autorité d’horodatage (voir 4)</td></tr>
+    <tr><td>Réclamations (date, défaut décrit, réponses du vendeur, preuves)</td><td>Suivre les échanges et les délais</td><td>Ton téléphone</td></tr>
+    <tr><td>Ton nom, ton adresse, ta ville</td><td>Pré-remplir tes courriers de réclamation</td><td>Ton téléphone</td></tr>
+    <tr><td><strong>Compte (facultatif) :</strong> adresse e-mail, identifiant de compte, mode de connexion (e-mail, Google ou Apple), nom affiché par Google ou Apple</td><td>Créer et gérer ton compte, retrouver tes données sur un autre téléphone</td><td>Service d’authentification Firebase de Google</td></tr>
+    <tr><td><strong>Sauvegarde dans ton compte (facultative) :</strong> un fichier chiffré</td><td>Changer de téléphone sans perdre tes données</td><td>Stockage Firebase de Google, espace Europe</td></tr>
+    <tr><td>Réglages (langue, thème, rappels, verrouillage)</td><td>Faire fonctionner l’application</td><td>Ton téléphone</td></tr>
   </table>
-  <p>L’éditeur <strong>ne reçoit pas</strong> ces données et n’y a pas accès. Les tickets et factures peuvent contenir des informations personnelles : elles ne quittent pas ton téléphone, sauf si <strong>tu</strong> les partages.</p>
+  <p>L’éditeur <strong>ne peut pas lire</strong> le contenu de ta sauvegarde : elle est chiffrée (AES-256) sur ton téléphone avec une clé que l’éditeur ne conserve pas. <strong>Si tu perds cette clé, la sauvegarde ne peut pas être récupérée.</strong></p>
 
-  <h2>3. Lecture des tickets</h2>
-  <p>La lecture automatique des tickets (reconnaissance de texte) se fait <strong>sur ton téléphone, hors ligne</strong>. Les photos ne sont pas envoyées à l’éditeur.</p>
-
-  <h2>4. Ce qui peut sortir de ton téléphone — uniquement sur ton action</h2>
+  <h2>3. Ce qui se fait sur ton téléphone</h2>
   <ul>
-    <li><strong>Courrier de réclamation :</strong> envoi par e-mail (ton application de messagerie s’ouvre avec le texte) ou en PDF partagé (WhatsApp, Messenger, etc.). Le contenu est alors transmis par le service que tu choisis, selon ses propres règles.</li>
-    <li><strong>Export des fiches :</strong> fichier partagé via le partage du téléphone.</li>
-    <li><strong>Sauvegarde complète :</strong> fichier chiffré (AES-256) contenant fiches, photos et factures, enregistré ou partagé là où tu le décides. La clé de restauration (générée, ou choisie par toi) <strong>n’est jamais conservée par Garantelle</strong> : sans elle, ni toi ni l’éditeur ne pouvez relire la sauvegarde.</li>
-    <li><strong>Dictée vocale :</strong> le micro n’est utilisé que lorsque tu appuies sur le bouton de dictée. La reconnaissance est assurée par le service de reconnaissance vocale de ton téléphone (sur Android, en général Google), qui peut utiliser une connexion internet selon ses propres règles.</li>
-    <li><strong>Sauvegarde automatique d’Android :</strong> l’application autorise la sauvegarde automatique d’Android. Si elle est activée sur ton téléphone, une copie de tes données peut être conservée dans ton compte Google, selon les règles de Google.</li>
-    <li><strong>Achats (formule Premium) :</strong> le paiement et l’abonnement sont gérés par Google Play. L’éditeur ne voit pas tes moyens de paiement.</li>
+    <li><strong>Lecture des tickets et des documents</strong> (reconnaissance de texte) : <strong>sur ton téléphone, hors ligne</strong>. Les images ne sont pas envoyées à l’éditeur.</li>
+    <li><strong>Verrouillage biométrique</strong> (facultatif) : la vérification est faite par Android ; l’application reçoit seulement « réussi » ou « échoué », jamais ton empreinte ni ton visage.</li>
+    <li><strong>Widget d’écran d’accueil et rappels</strong> : calculés et affichés localement. Le widget est effacé à la déconnexion.</li>
+    <li><strong>Recherche, bilan, inventaire, statistiques</strong> : calculés localement.</li>
   </ul>
 
-  <h2>5. Autorisations demandées, et quand</h2>
+  <h2>4. Ce qui peut sortir de ton téléphone</h2>
   <ul>
-    <li><strong>Notifications :</strong> pour les rappels de fin de garantie, demandées quand tu actives les rappels.</li>
+    <li><strong>Connexion et compte :</strong> si tu crées un compte, ton adresse e-mail (ou ton identité Google/Apple) est traitée par le service d’authentification Firebase de Google. Tu peux utiliser l’application <strong>sans compte</strong>.</li>
+    <li><strong>Sauvegarde dans ton compte :</strong> uniquement si tu la lances. Le fichier est chiffré avant l’envoi ; il est conservé dans un espace réservé à ton compte, jusqu’à ce que tu le supprimes ou que tu supprimes ton compte.</li>
+    <li><strong>Horodatage des documents :</strong> à l’ajout d’une facture, d’un ticket ou d’une preuve, l’application envoie <strong>l’empreinte (un code SHA-256), jamais le document</strong>, à une autorité d’horodatage publique : <em>freetsa.org</em>, ou à défaut <em>DigiCert</em> ou <em>Sectigo</em>. Ces services voient l’empreinte et ton adresse IP. Tu peux ne pas ajouter de document : sans connexion, rien n’est envoyé.</li>
+    <li><strong>Courrier de réclamation :</strong> envoi par e-mail ou PDF partagé, par le service que tu choisis. Le contenu est alors transmis selon les règles de ce service.</li>
+    <li><strong>Exports, inventaire, dossier SAV, certificat, agenda (.ics), CSV :</strong> fichiers partagés via le partage du téléphone, sur ton action.</li>
+    <li><strong>Sauvegarde complète en fichier :</strong> fichier chiffré (AES-256) enregistré ou partagé là où tu le décides.</li>
+    <li><strong>Dictée vocale :</strong> le micro n’est utilisé que quand tu appuies sur le bouton de dictée ; la reconnaissance est assurée par le service vocal de ton téléphone (souvent Google), selon ses propres règles.</li>
+    <li><strong>Notice d’un produit :</strong> le bouton « Chercher la notice » ouvre ton navigateur avec le nom du produit et du magasin dans un moteur de recherche, sur ton action.</li>
+    <li><strong>Sauvegarde automatique d’Android :</strong> si elle est activée sur ton téléphone, une copie de tes données peut être conservée dans ton compte Google, selon les règles de Google.</li>
+    <li><strong>Achats (Premium) :</strong> le paiement et l’abonnement sont gérés par Google Play. L’éditeur ne voit pas tes moyens de paiement.</li>
+  </ul>
+
+  <h2>5. Destinataires et transferts</h2>
+  <p>Google (Firebase : authentification et stockage ; Google Play : achats), Apple (si tu te connectes avec Apple) et les autorités d’horodatage citées ci-dessus agissent selon leurs propres conditions. Certains de ces prestataires peuvent traiter des données en dehors de l’Union européenne ; ils s’appuient pour cela sur les garanties prévues par le droit de l’Union (par exemple clauses contractuelles types ou cadre de protection des données UE–États-Unis), selon leurs engagements. Aucune donnée n’est vendue.</p>
+
+  <h2>6. Autorisations demandées, et quand</h2>
+  <ul>
+    <li><strong>Notifications :</strong> pour les rappels, quand tu les actives.</li>
     <li><strong>Micro :</strong> à la première dictée.</li>
     <li><strong>Appareil photo, photothèque, fichiers :</strong> via les sélecteurs du système, au moment de photographier ou d’importer.</li>
-    <li>L’application peut reprogrammer tes rappels après un redémarrage du téléphone.</li>
+    <li><strong>Biométrie :</strong> si tu actives le verrouillage.</li>
+    <li><strong>Internet :</strong> pour le compte, la sauvegarde cloud, l’horodatage et les achats.</li>
   </ul>
 
-  <h2>6. Tes droits et tes choix</h2>
-  <p>Tes données étant sur ton téléphone, tu les maîtrises directement : tu peux <strong>modifier</strong> une fiche, <strong>exporter</strong> tes fiches et <strong>tout supprimer</strong> (Paramètres &gt; Mes données). Désinstaller l’application supprime aussi ses données locales. Pour toute question ou demande, écris-nous au contact indiqué ci-dessus. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</p>
+  <h2>7. Tes droits</h2>
+  <p>Tu peux à tout moment <strong>accéder</strong> à tes données (elles sont sur ton téléphone), les <strong>modifier</strong>, les <strong>exporter</strong> (Paramètres &gt; Sauvegarde et restauration ; export JSON ; CSV), les <strong>supprimer</strong> (Paramètres &gt; Supprimer toutes mes données) et <strong>supprimer ton compte</strong>. Pour exercer un droit sur les données du compte (accès, rectification, effacement, limitation, opposition, portabilité) : <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a>. Tu peux aussi introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
-  <h2>7. Conservation, enfants, modifications</h2>
-  <p>Tes données sont conservées sur ton téléphone tant que tu ne les supprimes pas. L’application ne s’adresse pas aux enfants de moins de 13 ans. Si cette politique change, la date de mise à jour ci-dessus sera modifiée et, en cas de changement important, tu en seras informé dans l’application.</p>
+  <h2 id="suppression">8. Supprimer mon compte</h2>
+  <p><strong>Dans l’application :</strong> Paramètres &gt; Connexion &gt; « Supprimer mon compte ». Le compte et la sauvegarde chiffrée de ton compte sont supprimés ; les produits enregistrés sur ton téléphone ne le sont pas (utilise « Supprimer toutes mes données » pour cela).</p>
+  <p><strong>Sans l’application :</strong> écris à <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a> depuis l’adresse e-mail de ton compte, avec l’objet « Suppression de compte Garantelle ». Le compte et la sauvegarde sont supprimés dans un délai maximal de 30 jours.</p>
 
-  <h2>8. Information juridique</h2>
+  <h2>9. Conservation, âge, sécurité, modifications</h2>
+  <p>Les données du téléphone sont conservées tant que tu ne les supprimes pas. Le compte et la sauvegarde cloud sont conservés jusqu’à leur suppression. Les services d’horodatage appliquent leurs propres durées de conservation. L’application s’adresse aux personnes de 18 ans et plus. Si cette politique change, la date ci-dessus change et, pour les changements importants, tu en es informé dans l’application.</p>
+
+  <h2>10. Information juridique</h2>
   <p>Les échéances de garantie affichées sont <strong>indicatives</strong> (code de la consommation, garantie légale de conformité). Ce n’est pas un avis juridique.</p>
+
 </section>
 
 <section id="en" class="lang" lang="en">
-  <p class="muted">Last updated: 9 November 2026 · Garantelle Android app</p>
+  <p class="muted">Last updated: 15 November 2026 · Garantelle Android app</p>
 
-  <div class="note"><strong>In short:</strong> Garantelle works <strong>without an account or a server</strong>. Your records, photos, receipts and invoices stay <strong>on your phone</strong>. The app contains <strong>no ads, no analytics and no trackers</strong>.</div>
+  <div class="note"><strong>In short:</strong> your records, photos, receipts and invoices stay <strong>on your phone</strong>. An <strong>account is optional</strong>. The app contains <strong>no ads, no analytics and no trackers</strong>. If you turn on backup to your account, it is <strong>encrypted on your phone with a key only you know</strong>.</div>
 
   <h2>1. Who is responsible?</h2>
-  <p>Publisher of the Garantelle app.<br>Contact: <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a></p>
+  <p><strong>Publisher:</strong> MKBIZZZ<br>
+Status: sole proprietorship being registered (the SIREN number and address will be shown here once registered)<br>
+Contact: <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a></p>
 
-  <h2>2. Data you enter or the app reads</h2>
+  <h2>2. The data concerned</h2>
   <table>
     <tr><th>Data</th><th>Why</th><th>Where</th></tr>
-    <tr><td>Product name, category, store, purchase date and price, currency, country, invoice number, notes</td><td>Calculate the guarantee and warn you before it ends</td><td>Your phone</td></tr>
-    <tr><td>Product photos, receipts and invoices (photo, image, PDF)</td><td>Keep your proof of purchase</td><td>The app’s private storage, on your phone</td></tr>
-    <tr><td>Claims (sending date, defect described)</td><td>Track the seller’s reply deadline</td><td>Your phone</td></tr>
-    <tr><td>Your name, address, city</td><td>Pre-fill your next claim letters</td><td>Your phone</td></tr>
-    <tr><td>Settings (language, theme, reminders)</td><td>Make the app work</td><td>Your phone</td></tr>
+    <tr><td>Product name, category, store, purchase date and price, currency, country, invoice number, notes, maintenance, extra guarantees, manual link</td><td>Calculate the guarantee, warn you before it ends, track maintenance</td><td>Your phone</td></tr>
+    <tr><td>Product photos, receipts and invoices (photo, image, PDF), text read from those images</td><td>Keep your proof of purchase and find an invoice by a word</td><td>The app’s private storage, on your phone</td></tr>
+    <tr><td>Fingerprint (SHA-256) of each document and time-stamp response</td><td>Prove a document existed on a date</td><td>Your phone; only the fingerprint is sent to a time-stamping authority (see 4)</td></tr>
+    <tr><td>Claims (date, defect described, seller’s answers, proof)</td><td>Track exchanges and deadlines</td><td>Your phone</td></tr>
+    <tr><td>Your name, address, city</td><td>Pre-fill your claim letters</td><td>Your phone</td></tr>
+    <tr><td><strong>Account (optional):</strong> e-mail address, account identifier, sign-in method (e-mail, Google or Apple), name shown by Google or Apple</td><td>Create and manage your account, get your data back on another phone</td><td>Google’s Firebase authentication service</td></tr>
+    <tr><td><strong>Backup to your account (optional):</strong> one encrypted file</td><td>Change phone without losing your data</td><td>Google’s Firebase storage, Europe region</td></tr>
+    <tr><td>Settings (language, theme, reminders, lock)</td><td>Make the app work</td><td>Your phone</td></tr>
   </table>
-  <p>The publisher <strong>does not receive</strong> this data and has no access to it. Receipts and invoices may contain personal information: it does not leave your phone unless <strong>you</strong> share it.</p>
+  <p>The publisher <strong>cannot read</strong> your backup: it is encrypted (AES-256) on your phone with a key the publisher does not keep. <strong>If you lose this key, the backup cannot be recovered.</strong></p>
 
-  <h2>3. Receipt reading</h2>
-  <p>Automatic receipt reading (text recognition) runs <strong>on your phone, offline</strong>. Photos are not sent to the publisher.</p>
-
-  <h2>4. What can leave your phone — only when you act</h2>
+  <h2>3. What happens on your phone</h2>
   <ul>
-    <li><strong>Claim letter:</strong> sent by email (your email app opens with the text) or shared as a PDF (WhatsApp, Messenger, etc.). The content is then transmitted by the service you choose, under its own rules.</li>
-    <li><strong>Record export:</strong> a file shared through your phone’s share sheet.</li>
-    <li><strong>Full backup:</strong> an encrypted file (AES-256) containing records, photos and invoices, saved or shared wherever you decide. The restore key (generated, or chosen by you) is <strong>never kept by Garantelle</strong>: without it, neither you nor the publisher can read the backup.</li>
-    <li><strong>Voice dictation:</strong> the microphone is used only when you tap the dictation button. Recognition is handled by your phone’s speech recognition service (usually Google on Android), which may use an internet connection under its own rules.</li>
-    <li><strong>Android automatic backup:</strong> the app allows Android’s automatic backup. If enabled on your phone, a copy of your data may be kept in your Google account, under Google’s rules.</li>
+    <li><strong>Reading receipts and documents</strong> (text recognition): <strong>on your phone, offline</strong>. Images are not sent to the publisher.</li>
+    <li><strong>Biometric lock</strong> (optional): the check is done by Android; the app only receives “success” or “failure”, never your fingerprint or face.</li>
+    <li><strong>Home-screen widget and reminders</strong>: computed and shown locally. The widget is cleared when you sign out.</li>
+    <li><strong>Search, review, inventory, statistics</strong>: computed locally.</li>
+  </ul>
+
+  <h2>4. What can leave your phone</h2>
+  <ul>
+    <li><strong>Sign-in and account:</strong> if you create an account, your e-mail address (or your Google/Apple identity) is processed by Google’s Firebase authentication service. You can use the app <strong>without an account</strong>.</li>
+    <li><strong>Backup to your account:</strong> only when you start it. The file is encrypted before upload; it is kept in a space reserved for your account until you delete it or delete your account.</li>
+    <li><strong>Time-stamping documents:</strong> when you add an invoice, receipt or proof, the app sends <strong>the fingerprint (a SHA-256 code), never the document</strong>, to a public time-stamping authority: <em>freetsa.org</em>, or else <em>DigiCert</em> or <em>Sectigo</em>. These services see the fingerprint and your IP address. Without a connection, nothing is sent.</li>
+    <li><strong>Claim letter:</strong> sent by e-mail or shared as a PDF, through the service you choose. The content is then handled under that service’s rules.</li>
+    <li><strong>Exports, inventory, service file, certificate, calendar (.ics), CSV:</strong> files shared through your phone’s share sheet, when you act.</li>
+    <li><strong>Full backup to a file:</strong> an encrypted file (AES-256) saved or shared wherever you decide.</li>
+    <li><strong>Voice dictation:</strong> the microphone is used only when you tap the dictation button; recognition is handled by your phone’s speech service (often Google), under its own rules.</li>
+    <li><strong>Product manual:</strong> the “Search for the manual” button opens your browser with the product and store names in a search engine, when you tap it.</li>
+    <li><strong>Android automatic backup:</strong> if enabled on your phone, a copy of your data may be kept in your Google account, under Google’s rules.</li>
     <li><strong>Purchases (Premium):</strong> payment and subscription are handled by Google Play. The publisher does not see your payment methods.</li>
   </ul>
 
-  <h2>5. Permissions requested, and when</h2>
+  <h2>5. Recipients and transfers</h2>
+  <p>Google (Firebase: authentication and storage; Google Play: purchases), Apple (if you sign in with Apple) and the time-stamping authorities above act under their own terms. Some of them may process data outside the European Union, relying on the safeguards provided by EU law (for example standard contractual clauses or the EU–US data privacy framework), according to their commitments. No data is sold.</p>
+
+  <h2>6. Permissions requested, and when</h2>
   <ul>
-    <li><strong>Notifications:</strong> for guarantee-end reminders, requested when you turn reminders on.</li>
+    <li><strong>Notifications:</strong> for reminders, when you turn them on.</li>
     <li><strong>Microphone:</strong> at your first dictation.</li>
     <li><strong>Camera, photo library, files:</strong> through the system pickers, when you take a photo or import a file.</li>
-    <li>The app may reschedule your reminders after the phone restarts.</li>
+    <li><strong>Biometrics:</strong> if you turn on the lock.</li>
+    <li><strong>Internet:</strong> for the account, cloud backup, time-stamping and purchases.</li>
   </ul>
 
-  <h2>6. Your rights and choices</h2>
-  <p>Since your data is on your phone, you control it directly: you can <strong>edit</strong> a record, <strong>export</strong> your records and <strong>delete everything</strong> (Settings &gt; My data). Uninstalling the app also removes its local data. For any question or request, write to the contact above. You may also contact your data protection authority (in France: <a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</p>
+  <h2>7. Your rights</h2>
+  <p>You can at any time <strong>access</strong> your data (it is on your phone), <strong>edit</strong> it, <strong>export</strong> it (Settings &gt; Backup and restore; JSON export; CSV), <strong>delete</strong> it (Settings &gt; Delete all my data) and <strong>delete your account</strong>. To exercise a right over account data (access, rectification, erasure, restriction, objection, portability): <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a>. You may also lodge a complaint with your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
-  <h2>7. Retention, children, changes</h2>
-  <p>Your data stays on your phone until you delete it. The app is not directed at children under 13. If this policy changes, the update date above will change and, for important changes, you will be informed in the app.</p>
+  <h2 id="deletion">8. Delete my account</h2>
+  <p><strong>In the app:</strong> Settings &gt; Sign in &gt; “Delete my account”. The account and your account’s encrypted backup are deleted; products stored on your phone are not (use “Delete all my data” for that).</p>
+  <p><strong>Without the app:</strong> write to <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a> from your account’s e-mail address, with the subject “Garantelle account deletion”. The account and backup are deleted within 30 days at most.</p>
 
-  <h2>8. Legal information</h2>
+  <h2>9. Retention, age, security, changes</h2>
+  <p>Data on your phone is kept until you delete it. The account and cloud backup are kept until deleted. Time-stamping services apply their own retention periods. The app is intended for people aged 18 and over. If this policy changes, the date above will change and, for important changes, you will be told in the app.</p>
+
+  <h2>10. Legal information</h2>
   <p>The guarantee deadlines shown are <strong>indicative</strong> (French Consumer Code, legal guarantee of conformity). This is not legal advice.</p>
+
 </section>
 
 </main>
-<footer>© Garantelle · <a href="#fr">Français</a> · <a href="#en">English</a></footer>
+<footer>© Garantelle · <a href="mailto:mkbizzzpro@gmail.com">mkbizzzpro@gmail.com</a></footer>
 </body>
 </html>
